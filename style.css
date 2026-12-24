@@ -10,22 +10,31 @@
 
 body {
     margin: 0;
-    background-color: #1B244A;
-    box-sizing: border-box;
 }
 
-.container {
+body,
+.btn-row,
+button {
+    background-color: #1B244A;
+}
+
+.scoreboard {
     display: flex;
     justify-content: space-around;
     text-align: center;
     margin-top: 50px;
 }
 
-h3 {
+h2 {
     font-family: Sporty;
     font-size: 40px;
     color: #ffffff;
     margin: 20px auto;
+}
+
+.score-card,
+button {
+    font-family: 'Cursed Time';
 }
 
 .score-card {
@@ -34,26 +43,22 @@ h3 {
     max-height: 150px;
     padding: 10px 0;
     background-color: black;
-    font-family: 'Cursed Time';
     font-size: 90px;
     color: #F94F6D;
 }
 
-.btn {
+.btn-row {
     display: flex;
     justify-content: center;
     gap: 10px;
     margin: 10px 0;
-    background-color: #1B244A;
 }
 
 button {
     width: 45px;
     height: 45px;
-    background-color: #1B244A;
     border: 2px solid #9AABD8;
     border-radius: 5px;
-    font-family: 'Cursed Time';
     color: #9AABD8;
 }
 

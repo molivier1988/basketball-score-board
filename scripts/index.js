@@ -4,32 +4,12 @@ let guestScore = 0
 let homeScoreEl = document.getElementById("home-score")
 let guestScoreEl = document.getElementById("guest-score")
 
-function homeOnePoint() {
-    homeScore += 1
+function addHomePoints(points) {
+    homeScore += points
     homeScoreEl.textContent = homeScore
 }
 
-function homeTwoPoints() {
-    homeScore += 2
-    homeScoreEl.textContent = homeScore
-}
-
-function homeThreePoints() {
-    homeScore += 3
-    homeScoreEl.textContent = homeScore
-}
-
-function guestOnePoint() {
-    guestScore += 1
-    guestScoreEl.textContent = guestScore
-}
-
-function guestTwoPoints() {
-    guestScore += 2
-    guestScoreEl.textContent = guestScore
-}
-
-function guestThreePoints() {
-    guestScore += 3
+function addGuestPoints(points) {
+    guestScore += points
     guestScoreEl.textContent = guestScore
 }
