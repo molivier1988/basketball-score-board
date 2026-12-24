@@ -1,0 +1,64 @@
+@font-face {
+    font-family: Cursed Time;
+    src: url("/assets/fonts/CursedTimerUlil-Aznm.ttf");
+}
+
+@font-face {
+    font-family: Sporty;
+    src: url(/assets/fonts/Supers\ Sports\ Outline.otf);
+}
+
+body {
+    margin: 0;
+    background-color: #1B244A;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    margin-top: 50px;
+}
+
+h3 {
+    font-family: Sporty;
+    font-size: 40px;
+    color: #ffffff;
+    margin: 20px auto;
+}
+
+.score-card {
+    border: 5px solid green;
+    width: 150px;
+    max-height: 150px;
+    padding: 10px 0;
+    background-color: black;
+    font-family: 'Cursed Time';
+    font-size: 90px;
+    color: #F94F6D;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 10px 0;
+    background-color: #1B244A;
+}
+
+button {
+    width: 45px;
+    height: 45px;
+    background-color: #1B244A;
+    border: 2px solid #9AABD8;
+    border-radius: 5px;
+    font-family: 'Cursed Time';
+    color: #9AABD8;
+}
+
+button:hover {
+    font-size: 20px;
+    font-weight: bold;
+    color: gold;
+}

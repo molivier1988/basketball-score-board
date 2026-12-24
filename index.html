@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"
+        href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div>
+            <h3>HOME</h3>
+            <div class="score-card"
+                id="home-score">0
+            </div>
+            <div class="btn">
+                <button id="home1Point"
+                    onclick="homeOnePoint()">+1</button>
+                <button id="home2Points"
+                    onclick="homeTwoPoints()">+2</button>
+                <button id="home3Points"
+                    onclick="homeThreePoints()">+3</button>
+            </div>
+        </div>
+        <div>
+            <h3>GUEST</h3>
+            <div class="score-card"
+                id="guest-score">0
+            </div>
+            <div class="btn">
+                <button id="guestOnePoint"
+                    onclick="guestOnePoint()">+1</button>
+                <button id="guestTwoPoints"
+                    onclick="guestTwoPoints()">+2</button>
+                <button id="guestThreePoints"
+                    onclick="guestThreePoints()">+3</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/scripts/index.js"></script>
+</body>
+
+</html>
